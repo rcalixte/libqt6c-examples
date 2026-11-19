@@ -93,7 +93,7 @@ void set_shape(TetrixPiece* self, TetrixShape shape) {
 }
 
 void set_random_shape(TetrixPiece* self) {
-    set_shape(self, q_randomgenerator_bounded2((void*)q_randomgenerator_global(),
+    set_shape(self, q_randomgenerator_bounded2(q_randomgenerator_global(),
                                                NUM_SHAPES - 1) +
                         1);
 }
@@ -248,7 +248,7 @@ void show_next_piece(const TetrixBoard* self) {
     QRect* rect = q_pixmap_rect(pixmap);
 
     q_painter_fill_rect3(painter, rect,
-                         (void*)q_palette_window((void*)q_label_palette(self->next_piece_label)));
+                         q_palette_window(q_label_palette(self->next_piece_label)));
 
     for (int i = 0; i < NUM_CELLS; i++) {
         int x = get_x(&self->next_piece, i) - min_x(&self->next_piece);
