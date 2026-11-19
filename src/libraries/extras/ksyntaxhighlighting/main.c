@@ -33,8 +33,8 @@ int main(int argc, char* argv[]) {
     KSyntaxHighlighting__SyntaxHighlighter* highlighter = k_syntaxhighlighting__syntaxhighlighter_new2(document);
     KSyntaxHighlighting__Repository* repository = k_syntaxhighlighting__repository_new();
 
-    int lightness = q_color_lightness((void*)q_palette_color2(
-        (void*)q_plaintextedit_palette(plain_text_edit),
+    int lightness = q_color_lightness(q_palette_color2(
+        q_plaintextedit_palette(plain_text_edit),
         QPALETTE_COLORROLE_BASE));
 
     KSyntaxHighlighting__Theme* theme;
