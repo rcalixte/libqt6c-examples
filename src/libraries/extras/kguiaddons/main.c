@@ -4,7 +4,7 @@ static QLabel* label;
 
 static void on_text_changed(void* self, const char* text) {
     int pos = q_lineedit_cursor_position(self);
-    int ret = k_datevalidator_validate((void*)q_lineedit_validator(self), text, &pos);
+    int ret = k_datevalidator_validate(q_lineedit_validator(self), text, &pos);
 
     switch (ret) {
     case QVALIDATOR_STATE_ACCEPTABLE:
