@@ -66,7 +66,7 @@ zig build -Dextra-paths="C:/Qt/6/llvm-mingw_64"
 or
 
 ```bash
-zig build -Dextra-paths={"/opt/qt6","/opt/lib/qt6"}
+zig build -Dextra-paths="/opt/qt6" -Dextra-paths="/opt/lib/qt6"
 ```
 
 For Windows hosts, there is an additional option to specify the Qt installation directory. This is only required if passing in an alternate extra library path meant to override the default Qt library path:
