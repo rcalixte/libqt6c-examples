@@ -4,8 +4,8 @@
     .fingerprint = 0x221fd13f404bd8f9,
     .dependencies = .{
         .libqt6c = .{
-            .url = "git+https://github.com/rcalixte/libqt6c#0fad7569115cf200d783ac194ae5ddcf97d1de9a",
-            .hash = "libqt6c-6.8.2-DLhhNleaaBMgbcAfk0fUyV1EAEMQQIyKedV-Cu0UcGH5",
+            .url = "git+https://github.com/rcalixte/libqt6c#08f963ecdfe31729283c4bb1b340212706f5fac3",
+            .hash = "libqt6c-6.8.2-DLhhNlccaRNg9rxB3CvzgkZw68J3-VOpFNfEUqOhwiQM",
         },
     },
     .paths = .{
