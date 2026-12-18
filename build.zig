@@ -51,7 +51,7 @@ pub fn build(b: *std.Build) !void {
             if (!ok) continue;
             const parent_dir = std.Io.Dir.path.dirname(entry.path) orelse continue;
             if (is_windows and (std.mem.containsAtLeast(u8, parent_dir, 2, "\\") or
-                std.mem.containsAtLeast(u8, parent_dir, 1, "qtthreading") or
+                std.mem.containsAtLeast(u8, parent_dir, 1, "mainthread") or
                 std.mem.containsAtLeast(u8, parent_dir, 1, "webengine"))) continue;
             const qtlibs_path = b.fmt("{s}/{s}/{s}", .{ "src", parent_dir, "qtlibs" });
             var qtlibs_file = try b.root.openFile(b.graph.io, qtlibs_path, .{});
