@@ -1,0 +1,15 @@
+dispatch
+qabstractbutton
+qapplication
+qboxlayout
+qcoreapplication
+qguiapplication
+qlayout
+qlayoutitem
+qmainwindow
+qobject
+qpaintdevice
+qprogressbar
+qpushbutton
+qvariant
+qwidget
