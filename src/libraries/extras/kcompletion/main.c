@@ -7,16 +7,12 @@ int main(int argc, char* argv[]) {
     q_widget_set_window_title(widget, "Qt 6 KCompletion Example");
     q_widget_set_minimum_size2(widget, 300, 200);
 
-    QLabel* label = q_label_new3("Enter the letter 'H':");
-
     QVBoxLayout* vboxlayout = q_vboxlayout_new2();
-
     KLineEdit* lineedit = k_lineedit_new3();
     // Try different completion modes!
     k_lineedit_set_completion_mode(lineedit, KCOMPLETION_COMPLETIONMODE_COMPLETIONPOPUPAUTO);
 
     KCompletion* completion = k_completion_new();
-    k_completion_set_sounds_enabled(completion, false);
     k_lineedit_set_completion_object(lineedit, completion, true);
     k_lineedit_set_auto_delete_completion_object(lineedit, true);
 
@@ -24,7 +20,7 @@ int main(int argc, char* argv[]) {
     k_completion_set_items(completion, items);
 
     q_vboxlayout_add_stretch(vboxlayout);
-    q_vboxlayout_add_widget(vboxlayout, label);
+    q_vboxlayout_add_widget(vboxlayout, q_label_new3("Enter the letter 'H':"));
     q_vboxlayout_add_widget(vboxlayout, lineedit);
     q_vboxlayout_add_stretch(vboxlayout);
     q_widget_set_layout(widget, vboxlayout);
