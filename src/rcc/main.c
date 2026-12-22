@@ -4,8 +4,7 @@
 int main(int argc, char* argv[]) {
     QApplication* qapp = q_application_new(&argc, argv);
 
-    bool ok = qrc_rcc_init();
-    if (!ok)
+    if (!qrc_rcc_init())
         fprintf(stderr, "Resource initialization failed!\n");
 
     QWidget* widget = q_widget_new2();
@@ -45,8 +44,7 @@ int main(int argc, char* argv[]) {
     q_widget_show(widget);
     int result = q_application_exec();
 
-    ok = qrc_rcc_delete();
-    if (!ok)
+    if (!qrc_rcc_delete())
         fprintf(stderr, "Resource deinitialization failed!\n");
 
     q_size_delete(size1);
