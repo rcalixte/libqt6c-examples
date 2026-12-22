@@ -382,8 +382,8 @@ void on_key_press_event(void* self, void* event) {
         if (global_board.cur_x == 0 || global_board.cur_x >= BOARD_WIDTH - 1)
             return;
         if (global_board.cur_piece.piece_shape == LINE_SHAPE &&
-                global_board.cur_x <= 1 ||
-            global_board.cur_x >= BOARD_WIDTH - 2)
+            (global_board.cur_x <= 1 ||
+             global_board.cur_x >= BOARD_WIDTH - 2))
             return;
 
         rotated_right(&global_board.cur_piece);
@@ -394,8 +394,8 @@ void on_key_press_event(void* self, void* event) {
         if (global_board.cur_x == 0 || global_board.cur_x >= BOARD_WIDTH - 1)
             return;
         if (global_board.cur_piece.piece_shape == LINE_SHAPE &&
-                global_board.cur_x <= 1 ||
-            global_board.cur_x >= BOARD_WIDTH - 2)
+            (global_board.cur_x <= 1 ||
+             global_board.cur_x >= BOARD_WIDTH - 2))
             return;
 
         rotated_left(&global_board.cur_piece);
